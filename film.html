@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#080b12" />
+    <title>Film | Pale Blue Dot</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Mono:wght@300;400&family=Manrope:wght@400;500;600&family=Syne:wght@500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="film-page-body">
+    <div class="grain" aria-hidden="true"></div>
+    <header class="film-page-header">
+      <a class="brand" href="index.html#top" aria-label="Pale Blue Dot home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Pale Blue Dot</span>
+      </a>
+      <a class="back-link" href="index.html#program">
+        <span aria-hidden="true">←</span> Back to program
+      </a>
+    </header>
+
+    <main class="film-page" aria-labelledby="film-page-title">
+      <section class="film-cover" aria-label="Film artwork">
+        <div class="film-cover-art" aria-hidden="true">
+          <img class="film-cover-poster" src="" alt="" />
+        </div>
+        <div class="cover-caption">
+          <span class="cover-index"></span>
+          <span>Pale Blue Dot / Eight Journeys Away from Home and Back</span>
+        </div>
+      </section>
+
+      <div class="film-page-content">
+        <section class="film-intro">
+          <div class="film-heading">
+            <p class="film-page-index"></p>
+            <h1 id="film-page-title"></h1>
+          </div>
+          <dl class="film-meta">
+            <div><dt>Director</dt><dd></dd></div>
+            <div><dt>Year</dt><dd></dd></div>
+            <div><dt>Country</dt><dd></dd></div>
+            <div><dt>Runtime</dt><dd></dd></div>
+          </dl>
+        </section>
+
+        <div class="film-writing">
+          <div class="writing-space" aria-label="Blank content space"></div>
+          <div class="writing-space" aria-label="Blank content space"></div>
+          <div class="writing-space" aria-label="Blank content space"></div>
+        </div>
+        <section class="shorts-addon" hidden aria-label="Additional shorts program entry"></section>
+
+        <a class="next-film-link" href="index.html#program">
+          <span>Return to the journey</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
